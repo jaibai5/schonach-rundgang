@@ -2,7 +2,7 @@
 
 **[Rundgang öffnen](https://jaibai5.github.io/schonach-rundgang/)** (Smartphone, Tablet oder Computer, Browser mit WebGL 2)
 
-Ein begehbares 3D-Modell der oberen Stadt von Schonach in acht Zeitständen von 1909 bis 2012. Rund fünfzig Häuser zwischen Mühleweiher, Kirche, Schule und Schwarzwaldstraße sind nach alten Ansichten einzeln nachgebaut, darunter die alte Pfarrkirche von vor 1912, Hotel Lamm, Gasthof Schwanen, die Strohhutfabrik Sauter, das Kaufhaus am Weiher und Haus Sommerberg, das spätere Haus Tannengrün. Bei historischen Fotos steht die Kamera dort, wo damals fotografiert wurde, sodass sich Aufnahme und Modell direkt vergleichen lassen.
+Ein begehbares 3D-Modell der oberen Stadt von Schonach in acht Zeitständen von 1909 bis 2012. Rund siebzig Häuser zwischen Mühleweiher, Kirche, Schule, Schwarzwaldstraße und Sommerbergstraße sind nach alten Ansichten einzeln nachgebaut, darunter die alte Pfarrkirche von vor 1912, Hotel Lamm, Gasthof Schwanen, die Strohhutfabrik Sauter, das Kaufhaus am Weiher und Haus Sommerberg, das spätere Haus Tannengrün. Bei historischen Fotos steht die Kamera dort, wo damals fotografiert wurde, sodass sich Aufnahme und Modell direkt vergleichen lassen.
 
 **Bedienung am Smartphone:** ein Finger zum Umsehen, zwei Finger zum Zoomen, auf den Boden tippen zum Hingehen, auf ein Haus tippen für seine Geschichte. Am Computer: W A S D und Maus, V öffnet die Fotos, O die Karte.
 
