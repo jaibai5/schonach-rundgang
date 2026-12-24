@@ -1,0 +1,97 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#16201b"><title>Schonach im Schwarzwald · Rundgang durch die Zeit</title><meta name="description" content="Schonach im Schwarzwald in 3D: durch acht Bauphasen von 1909 bis 2012 gehen, mit historischen Fotos vom selben Standpunkt vergleichen."><meta property="og:type" content="website"><meta property="og:title" content="Schonach im Schwarzwald · Rundgang durch die Zeit"><meta property="og:description" content="Schonach im Schwarzwald in 3D: durch acht Bauphasen von 1909 bis 2012 gehen, mit historischen Fotos vom selben Standpunkt vergleichen."><meta property="og:url" content="https://jaibai5.github.io/schonach-rundgang/"><meta property="og:image" content="https://jaibai5.github.io/schonach-rundgang/vorschau.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://jaibai5.github.io/schonach-rundgang/"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Schonach"><link rel="modulepreload" href="rundgang.12aa2921.js"><style>:root{--papier:#f6f0e2;--tinte:#2a2620;--gruen:#22352c;--rand:#e9dfc655;--akzent:#c8573a}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;background:#1c2620;color:var(--papier);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}canvas:active{cursor:grabbing}
+button,select{font:inherit;color:inherit;background:transparent;border:0;border-radius:6px;padding:8px 12px;cursor:pointer}button:hover{background:#fff2}button:focus-visible,input:focus-visible{outline:2px solid #ffd98a;outline-offset:2px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;line-height:1.15}
+#hud{position:fixed;inset:0;pointer-events:none}#hud>*{pointer-events:auto;position:absolute}#hud>header,#hud>#tasten{pointer-events:none}
+header{left:28px;top:20px;text-shadow:0 1px 10px #000a;max-width:46vw}header h1{font-size:clamp(20px,2.5vw,36px);margin:2px 0 4px}header small{letter-spacing:.14em;text-transform:uppercase;font-size:10.5px}header p{margin:0;font-size:12.5px;opacity:.92}
+nav,#zeit,#tafel,#vergleich{background:#1d2c25e8;border:1px solid var(--rand);border-radius:10px;box-shadow:0 8px 28px #0006}
+nav{right:20px;top:20px;padding:4px;display:flex;gap:2px}nav .an{background:var(--papier);color:var(--tinte)}nav i{font-style:normal}nav svg{display:none;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#voll svg{display:block;width:18px;height:18px}#voll{padding:9px 11px}
+#zeit{left:50%;bottom:20px;transform:translateX(-50%);display:flex;padding:5px;gap:3px;max-width:calc(100vw - 24px)}#zeit button{padding:7px 12px;text-align:center;white-space:nowrap}#zeit b{display:block;font:19px Georgia,serif}#zeit span{font-size:11px;opacity:.85}#zeit .an{background:var(--papier);color:var(--tinte)}
+#tasten{left:28px;bottom:16px;margin:0;font-size:12px;text-shadow:0 1px 6px #000;opacity:.9;line-height:1.7}
+#tafel{right:20px;top:74px;width:min(400px,calc(100vw - 32px));max-height:calc(100vh - 190px);overflow:auto;padding:18px 20px 20px}#tafel h2{font-size:23px;margin-bottom:8px}#tafel h3{font-size:16px;margin:18px 0 6px}#tafel p{margin:6px 0 10px}#tafel a{color:#f0c98b}#tafelzu{position:absolute;right:8px;top:8px;font-size:20px;line-height:1;padding:6px 11px}
+.karten{display:grid;grid-template-columns:1fr 1fr;gap:10px}.karten button{padding:0;text-align:left;background:#0003;overflow:hidden}.karten img{width:100%;height:104px;object-fit:cover;display:block}.karten span{display:block;padding:6px 9px 8px;font-size:12px;line-height:1.35}.karten em{font-style:normal;opacity:.75;display:block}
+.liste button{display:block;width:100%;text-align:left;border-bottom:1px solid #fff1;border-radius:0}
+label{display:flex;justify-content:space-between;margin-top:14px;font-weight:600}label output{font-weight:400}input[type=range]{width:100%;accent-color:#e2a45c;margin:6px 0 2px}
+.umschalt{display:inline-flex;background:#0004;border-radius:7px;padding:2px}.umschalt button{padding:5px 11px}.umschalt .an{background:var(--papier);color:var(--tinte)}
+#vergleich{left:50%;bottom:104px;transform:translateX(-50%);padding:9px 12px;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px)}#vergleich input{width:190px}#vergleich b{font:16px Georgia,serif}#vende{background:var(--akzent)}#vergleich.ohne .umschalt,#vergleich.ohne input{display:none}#vergleich.ohne #vjahr::after{content:' · Originalfoto aus Rechtegründen nicht enthalten'}
+#fotolage{position:fixed;overflow:hidden;pointer-events:none}#fotolage img{width:100%;height:100%;display:block}#naht{position:absolute;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 8px #000a}
+#laden{position:fixed;inset:0;background:radial-gradient(circle at 50% 30%,#33483d,#16201b);display:grid;place-items:center;text-align:center;transition:opacity .6s}#laden.weg{opacity:0;pointer-events:none}#laden h1{font-size:38px}.balken{width:260px;height:3px;background:#fff2;margin:14px auto;border-radius:2px}.balken i{display:block;height:100%;width:0;background:#e2a45c;border-radius:2px}
+#stab{display:none;left:26px;bottom:120px;width:112px;height:112px;border-radius:50%;background:#1d2c2588;border:1px solid #fff6;touch-action:none}#stab i{position:absolute;left:36px;top:36px;width:40px;height:40px;border-radius:50%;background:#fff9}
+#gross{position:fixed;inset:0;background:#0d1310f2;display:grid;grid-template-rows:auto 1fr auto;padding:18px;gap:12px;z-index:5}#gross img{max-width:100%;max-height:100%;margin:auto;object-fit:contain}#gross header{position:static;max-width:none;display:flex;justify-content:space-between;align-items:center}
+#flug{display:none;right:18px;bottom:112px;flex-direction:column;align-items:stretch;gap:6px;width:76px}#flug button{background:#1d2c25d8;border:1px solid var(--rand);padding:11px 4px;font-size:13px;touch-action:none;user-select:none;-webkit-user-select:none}#flug #hoch,#flug #runter{display:none;font-size:15px}#flug.an #hoch,#flug.an #runter{display:block}#flug.an #fliegen{background:var(--papier);color:var(--tinte)}
+button{touch-action:manipulation}
+@media(max-width:1180px){#tasten{display:none}}
+
+/* ---- Beruehrgeraete: Ecken und Leisten des Geraets freihalten, grosse Ziele, Tafel als Blatt von unten */
+:root{--o:env(safe-area-inset-top,0px);--u:env(safe-area-inset-bottom,0px);--l:env(safe-area-inset-left,0px);--r:env(safe-area-inset-right,0px)}
+.mobil #tasten,.mobil .tastatur{display:none}.mobil #stab{display:block}.mobil #flug{display:flex}
+.mobil #stab{left:calc(18px + var(--l));bottom:calc(96px + var(--u))}.mobil #flug{right:calc(14px + var(--r));bottom:calc(96px + var(--u))}
+.mobil input[type=range]{height:34px}.mobil .liste button{padding:13px 10px}.mobil .umschalt button{padding:9px 14px}.mobil label{margin-top:10px}
+.mobil .foto #stab,.mobil .foto #flug,.foto #zeit+#tasten{display:none}
+@media(max-width:860px){
+  nav{left:calc(8px + var(--l));right:calc(8px + var(--r));top:calc(8px + var(--o));justify-content:space-between;padding:3px}
+  nav button{flex:1;padding:6px 2px 5px;font-size:11px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:3px;white-space:nowrap}nav svg,#voll svg{display:block;width:21px;height:21px}nav i{display:none}#voll{flex:0 0 44px;justify-content:center}#voll span{display:none}
+  header{left:calc(16px + var(--l));top:calc(70px + var(--o));max-width:min(78vw,520px)}header h1{font-size:23px}header small{font-size:9.5px}header p{font-size:12px;line-height:1.4}
+  #zeit{left:calc(8px + var(--l));right:calc(8px + var(--r));max-width:none;transform:none;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;bottom:calc(10px + var(--u));padding:4px}#zeit::-webkit-scrollbar{display:none}#zeit button{padding:8px 11px;flex:0 0 auto}#zeit b{font-size:16px}#zeit span{font-size:10.5px}
+  #tafel{left:0;right:0;top:auto;bottom:0;width:auto;max-height:66vh;max-height:66dvh;border-radius:16px 16px 0 0;border-width:1px 0 0;padding:26px 18px calc(22px + var(--u));z-index:3;overscroll-behavior:contain;background:#1a2822f4}#tafel::before{content:'';position:absolute;left:50%;top:9px;width:42px;height:4px;margin-left:-21px;border-radius:2px;background:#fff5}#tafelzu{right:10px;top:10px;font-size:24px;padding:8px 14px}
+  #vergleich{flex-wrap:wrap;gap:7px 10px;left:calc(8px + var(--l));right:calc(8px + var(--r));bottom:calc(84px + var(--u));transform:none;max-width:none;padding:10px 12px}#vergleich b{flex:1 1 50%;line-height:1.2}#vergleich #vjahr{order:1;flex:1 1 100%;font-size:12px;opacity:.85;margin-top:-4px}#vergleich input{order:2;flex:1 1 100%;width:100%}#vergleich .umschalt{order:3;flex:1}#vergleich .umschalt button{flex:1;padding:9px 6px}#vzurueck,#vweiter{font-size:20px;line-height:1;padding:10px 16px;background:#fff1}#vende{order:3;padding:10px 15px}#vergleich.ohne #vende{flex:1}.foto header{display:none}
+  .karten img{height:92px}#laden h1{font-size:34px}
+}
+/* Handy im Querformat: alles flach an die Raender */
+@media(max-height:520px) and (orientation:landscape){
+  nav{left:auto;right:calc(8px + var(--r));top:calc(6px + var(--o));padding:2px}nav button{flex:none;flex-direction:column;align-items:center;display:flex;gap:1px;padding:4px 9px;font-size:10px;line-height:1.2}nav svg,#voll svg{display:block;width:18px;height:18px}nav i{display:none}#voll{padding:8px 9px}
+  header{left:calc(14px + var(--l));top:calc(8px + var(--o));max-width:42vw}header h1{font-size:19px;margin:0}header small{display:none}header p{font-size:11px;line-height:1.35}
+  #zeit{left:50%;right:auto;transform:translateX(-50%);max-width:calc(100vw - 330px);bottom:calc(6px + var(--u));padding:3px}#zeit button{padding:7px 10px;min-height:34px}#zeit b{font-size:14px}#zeit span{display:none}
+  .mobil #stab{bottom:calc(14px + var(--u));width:96px;height:96px}#stab i{left:28px;top:28px}.mobil #flug{bottom:calc(12px + var(--u))}
+  #tafel{left:auto;right:calc(8px + var(--r));top:calc(56px + var(--o));bottom:calc(8px + var(--u));width:min(400px,56vw);max-height:none;border-radius:12px;border-width:1px;padding:14px 16px}#tafel::before{display:none}
+  #vergleich{left:50%;right:auto;transform:translateX(-50%);bottom:calc(6px + var(--u));flex-wrap:nowrap;padding:5px 9px;max-width:calc(100vw - 20px)}#vergleich b,#vergleich #vjahr{flex:0 1 auto;margin:0;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:22vw;order:0}#vergleich input,#vergleich .umschalt{order:0;flex:1 1 120px;width:120px}#vergleich .umschalt{flex:0 0 auto;width:auto}#vergleich.ohne #vjahr{max-width:46vw}#vende{order:0;white-space:nowrap}.foto #zeit,.foto header{display:none}
+}
+</style></head>
+<body>
+<canvas id="bild" aria-label="Dreidimensionale Ansicht von Schonach"></canvas>
+<div id="fotolage" hidden><img id="fotobild" alt=""><i id="naht"></i></div>
+<div id="hud">
+  <header><small>Schonach im Schwarzwald</small><h1 id="titel"></h1><p id="stand"></p></header>
+  <nav aria-label="Werkzeuge">
+    <button data-tafel="fotos" title="Fotostandpunkte (V)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 17 5-5 4 4 3-3 4 4"/><circle cx="15.5" cy="9" r="1.3"/></svg><span>Fotos</span></button>
+    <button data-tafel="orte" title="Standpunkte (O)"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Orte</span></button>
+    <button data-tafel="licht" title="Licht und Wetter (B)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.5M12 18.5v2.5M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></svg><span>Licht<i> &amp; Wetter</i></span></button>
+    <button data-tafel="info" title="Info und Hilfe (I)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.5v.6"/></svg><span>Info</span></button>
+    <button id="ton" aria-pressed="false" title="Ton (T)"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Ton aus</span></button>
+    <button id="voll" title="Vollbild" aria-label="Vollbild"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span></span></button>
+  </nav>
+  <div id="vergleich" hidden><b id="vtitel"></b><span id="vjahr"></span><div class="umschalt" role="group"><button data-art="wisch" class="an">Wischen</button><button data-art="blend">Überblenden</button></div><input id="vregler" type="range" min="0" max="100" value="50" aria-label="Anteil des Originalfotos"><button id="vzurueck" title="Vorheriges Foto" aria-label="Vorheriges Foto">‹</button><button id="vweiter" title="Nächstes Foto" aria-label="Nächstes Foto">›</button><button id="vende">Losgehen</button></div>
+  <div id="zeit" role="group" aria-label="Bauphase"></div>
+  <p id="tasten"></p>
+  <div id="stab" aria-hidden="true"><i></i></div>
+  <div id="flug"><button id="hoch" aria-label="Höher">▲</button><button id="fliegen">Fliegen</button><button id="runter" aria-label="Tiefer">▼</button></div>
+  <aside id="tafel" hidden><button id="tafelzu" aria-label="Schließen">×</button><div id="tafelinhalt"></div></aside>
+</div>
+<div id="laden"><div><h1>Schonach</h1><p id="ladetext">Schonach wird aufgebaut …</p><div class="balken"><i id="ladebalken"></i></div></div></div>
+<script>window.DATEN={"t:asphalt_farbe":"d/t_asphalt_farbe.8aa8bad2.webp","t:backstein_farbe":"d/t_backstein_farbe.2ff7ad98.webp","t:backstein_normal":"d/t_backstein_normal.285ef7bd.webp","t:biber_farbe":"d/t_biber_farbe.39c1e2ca.webp","t:biber_normal":"d/t_biber_normal.8f02647f.webp","t:falzziegel_farbe":"d/t_falzziegel_farbe.28832e58.webp","t:falzziegel_normal":"d/t_falzziegel_normal.e9f9351f.webp","t:fichtenzweig":"d/t_fichtenzweig.16f44fd0.webp","t:fichtenzweig2":"d/t_fichtenzweig2.3c18a675.webp","t:geranien":"d/t_geranien.785aacf9.webp","t:gras":"d/t_gras.b88874b3.webp","t:gras_farbe":"d/t_gras_farbe.bdf78b8e.webp","t:gras_normal":"d/t_gras_normal.12590b73.webp","t:holz_normal":"d/t_holz_normal.f271bd84.webp","t:kies_farbe":"d/t_kies_farbe.40a85fc7.webp","t:kies_normal":"d/t_kies_normal.95f47151.webp","t:laub_ahorn":"d/t_laub_ahorn.a0084b47.webp","t:laub_birke":"d/t_laub_birke.a467fcb2.webp","t:laub_hecke":"d/t_laub_hecke.29dfbec8.webp","t:laub_rund":"d/t_laub_rund.3f1f8415.webp","t:maske_haus_sommerberg":"d/t_maske_haus_sommerberg.25225bf3.webp","t:maske_pension_sommerberg":"d/t_maske_pension_sommerberg.910f75ad.webp","t:maske_sommerberg":"d/t_maske_sommerberg.e0e60881.webp","t:maske_tannengruen":"d/t_maske_tannengruen.8d5f41b6.webp","t:maske_wandbild":"d/t_maske_wandbild.9db39a36.webp","t:mauer_farbe":"d/t_mauer_farbe.e9196c6c.webp","t:mauer_normal":"d/t_mauer_normal.70b97a84.webp","t:platten_farbe":"d/t_platten_farbe.28cc969a.webp","t:putz_normal":"d/t_putz_normal.3ca1c359.webp","t:rauputz_normal":"d/t_rauputz_normal.460883c9.webp","t:rauschen":"d/t_rauschen.3d6c40b1.webp","t:rinde_farbe":"d/t_rinde_farbe.2feda149.webp","t:rinde_normal":"d/t_rinde_normal.e5ddd6a0.webp","t:schalung_farbe":"d/t_schalung_farbe.fb677203.webp","t:schalung_normal":"d/t_schalung_normal.32ef52e9.webp","t:schilf":"d/t_schilf.9753262f.webp","t:schindel_farbe":"d/t_schindel_farbe.7c1ddf11.webp","t:schindel_normal":"d/t_schindel_normal.f49d94cf.webp","t:schnee_normal":"d/t_schnee_normal.2c75caed.webp","t:zweige":"d/t_zweige.2b5a38ed.webp","b:fernblick1":"d/b_fernblick1.e7ec978e.webp","b:fernblick2":"d/b_fernblick2.ce22ddf9.webp","b:fluegel1950":"d/b_fluegel1950.5ef3b4d9.webp","b:foto1909":"d/b_foto1909.dabadde0.webp","b:garten1950":"d/b_garten1950.82f8552a.webp","b:garten_nah":"d/b_garten_nah.5234c680.webp","b:giebel_veranda":"d/b_giebel_veranda.a32f9f9e.webp","b:hock1925":"d/b_hock1925.0886991f.webp","b:luft_1951":"d/b_luft_1951.c065b186.webp","b:luft_1968":"d/b_luft_1968.55838472.webp","b:luft_1973":"d/b_luft_1973.9c979d0f.webp","b:luft_1979":"d/b_luft_1979.f21df932.webp","b:luft_1985":"d/b_luft_1985.6f40525c.webp","b:nr718":"d/b_nr718.f022f4a1.webp","b:rebstock_luft":"d/b_rebstock_luft.288f2992.webp","b:winter_garten":"d/b_winter_garten.5eb25bbc.webp","b:winter_veranda":"d/b_winter_veranda.4735dfc7.webp","m:autos1964":"d/m_autos1964.9c3fbdda.webp","m:baeume_garten":"d/m_baeume_garten.37c1082b.webp","m:balkon":"d/m_balkon.efe1a106.webp","m:tannengruen_luft":"d/m_tannengruen_luft.9b1c8ec1.webp","m:tannengruen_strasse":"d/m_tannengruen_strasse.b6f698d1.webp","m:winter_wandbild":"d/m_winter_wandbild.1184189c.webp","m:zaun1958":"d/m_zaun1958.84f68543.webp","m:zaun_giebel":"d/m_zaun_giebel.b9fca8aa.webp","d:gelaende_1951":"d/d_gelaende_1951.3278f4e3.png","d:gelaende_1968":"d/d_gelaende_1968.75fb6263.png","d:gelaende_1975":"d/d_gelaende_1975.d2a00845.png","d:gelaende_2000":"d/d_gelaende_2000.20eb9da0.png","d:gelaende_fern":"d/d_gelaende_fern.0c1a0b45.png","d:gelaende_mittel":"d/d_gelaende_mittel.dfe836b8.png","t:wald":"d/t_wald.f816388b.png"}</script>
+<script type="module" src="rundgang.12aa2921.js"></script>
+<!-- three.js: The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+ -->
+</body></html>
